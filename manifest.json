@@ -1,0 +1,10 @@
+{
+  "Name": "Animal Sitter Continued (SVE & Custom Farms)",
+  "Author": "RJohnDev",
+  "Version": "2.4.0",
+  "Description": "Updated fork of Animal Sitter with full support for Stardew Valley Expanded (Grampleton Fields), custom farms, and instant cursor chest binding.",
+  "UniqueID": "RJohnDev.AnimalSitterContinued",
+  "EntryDll": "AnimalSitter.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ "Nexus:57746" ]
+}
